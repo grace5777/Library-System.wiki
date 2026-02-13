@@ -1,4 +1,4 @@
-I am going to create a library system that will allow for 3 different users, the members, librarians and administrators. They will all have different abilities on what they can do. 
+I am going to create a library system that will allow for 3 different users, the members, librarians and administrators. They will all have different abilities on what they can do. Below are the functional requirements for the members, librarians and administrators, and the non-functional requirements for everything:
 
 Functions for members:
 - Log in securely and view personal borrowing information
