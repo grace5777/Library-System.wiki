@@ -1,28 +1,53 @@
-I am going to create a library system that will allow for 3 different users, the members, librarians and administrators. They will all have different abilities on what they can do. Below are the functional requirements for the members, librarians and administrators, and the non-functional requirements for everything:
+User login:
+Information scope – 
+Assumption – 
 
-Functions for members:
-- Log in securely and view personal borrowing information
-- Search for books by title or author 
-- Check book availability 
-- Borrow books (up to 5 at a time)
-- Return books
-- Reserve books that are currently on a loan 
+Book search:
+Information scope – 
+Assumption – 
 
-Functions for librarians:
-- Add books 
-- Update book records 
-- Remove books 
-- Handle borrowing requests 
-- Handle reservation requests 
-- Generate reports (e.g. overdue book list)
+Book borrowing:
+Information scope – 
+Assumption –  
 
-Administrator functions: 
-- Manage member accounts 
-- Manage librarian accounts 
-- Set borrowing time limits 
-- Set late return penalties 
+Book returning:
+Information scope – 
+Assumption –  
 
-Non-functions:
-- Members can borrow up to 5 books at once 
-- Reservations expire after 3 days if the book hasn't been collected 
-- Borrowing or reserving must be processed quickly 
+Book reservations:
+Information scope – 
+Assumption –  
+
+Book management:
+Information scope – 
+Assumption – 
+
+Overdue report:
+Information scope – 
+Assumption –  
+
+Account management:
+Information scope – 
+Assumption –  
+
+Rule configuration:
+Information scope – 
+Assumption –  
+
+Automatic status update:
+Information scope – 
+Assumption –  
+
+Notification system:
+Information scope – 
+Assumption –  
+
+
+Non-functional: 
+Performance 
+
+Security 
+
+Usability 
+
+Testability 
