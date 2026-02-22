@@ -21,17 +21,17 @@ Members:
 * Reserve books that are currently on a loan
 
 Librarians:
-•	Add books
-•	Update book records
-•	Remove books
-•	Handle borrowing requests
-•	Handle reservation requests
-•	Generate reports (e.g. overdue book list)
+* Add books <br>
+* Update book records
+* Remove books
+* Handle borrowing requests
+* Handle reservation requests
+* Generate reports (e.g. overdue book list)
 
 Administrator:
-•	Manage member accounts
-•	Manage librarian accounts
-•	Set borrowing time limits
-•	Set late return penalties
+* Manage member accounts <br>
+* Manage librarian accounts
+* Set borrowing time limits
+* Set late return penalties
 
 
