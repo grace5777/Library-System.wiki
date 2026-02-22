@@ -1,5 +1,8 @@
 ### Case Study Overview
 
+***
+
+
 The City Library wants to be able to streamline its operations, because of this we will design The Smart Library Management System (SLMS). It will allow library members, librarians and administrators be able to manage books, accounts and any other task efficiently. 
 
 ### System Overview 
