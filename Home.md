@@ -10,7 +10,7 @@ The City Library wants to be able to streamline its operations, because of this 
 ***
 
 
-The SLMS will do the following requirements: 
+## The SLMS will do the following requirements: 
 
 Members:
 * Log in securely and view personal borrowing information <br>
@@ -19,6 +19,7 @@ Members:
 * Borrow books (up to 5 at a time)
 * Return books
 * Reserve books that are currently on a loan
+<br>
 
 Librarians:
 * Add books <br>
@@ -27,6 +28,7 @@ Librarians:
 * Handle borrowing requests
 * Handle reservation requests
 * Generate reports (e.g. overdue book list)
+<br>
 
 Administrator:
 * Manage member accounts <br>
