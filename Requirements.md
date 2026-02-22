@@ -3,9 +3,11 @@
 ### User login: 
 Information: 
 * Members, librarians and admins should be able to log in <br>
+
 Scope: 
 * Have a username and password 
 * Access will be grated to the different roles based on the login information <br>
+
 Assumption: 
 * Users will have already registered and have an account 
 
