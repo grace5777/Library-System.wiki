@@ -13,12 +13,12 @@ The City Library wants to be able to streamline its operations, because of this 
 The SLMS will do the following requirements: 
 
 Members:
-•	Log in securely and view personal borrowing information /br
-•	Search for books by title or author
-•	Check book availability
-•	Borrow books (up to 5 at a time)
-•	Return books
-•	Reserve books that are currently on a loan
+* Log in securely and view personal borrowing information 
+* Search for books by title or author
+* Check book availability
+* Borrow books (up to 5 at a time)
+* Return books
+* Reserve books that are currently on a loan
 
 Librarians:
 •	Add books
