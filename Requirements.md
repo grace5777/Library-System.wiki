@@ -1,12 +1,12 @@
 ## Functional Requirements 
 
-### User login: <br>
-Information: <br>
-* Members, librarians and admins should be able to log in <br>
-Scope: <br>
-* Have a username and password <br>
+### User login: 
+Information: 
+* Members, librarians and admins should be able to log in 
+Scope: 
+* Have a username and password 
 * Access will be grated to the different roles based on the login information 
-Assumption: <br> 
+Assumption: 
 * Users will have already registered and have an account 
 
 Book search:
