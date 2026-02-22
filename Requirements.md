@@ -1,6 +1,6 @@
 ## Functional Requirements 
 
-### User login: 
+### User login 
 Information: 
 * Members, librarians and admins should be able to log in <br>
 
@@ -11,8 +11,7 @@ Scope:
 Assumption: 
 * Users will have already registered and have an account <br>
 
-<br>
-### Book search:
+### Book search
 Information:
 * Members can search for books off of their title or author and see the availability status <br>
 
@@ -23,7 +22,7 @@ Scope:
 Assumption:
 * All the book records are up to date <br>
 
-### Book borrowing:
+### Book borrowing
 Information:
 * Members are able to borrow books <br>
  
@@ -33,7 +32,7 @@ Scope:
 Assumption:
 * The members account hasn't reached the 5 book limit <br>
 
-### Book returning:
+### Book returning
 Information:
 * Members can return books they have borrowed <br>
 
@@ -43,7 +42,7 @@ Scope:
 Assumption: 
 * The system is correctly keeping tack of borrowed books <br>
 
-### Book reservations:
+### Book reservations
 Information:
 * Members are able to reserve unavailable books <br> 
  
@@ -53,7 +52,7 @@ Scope:
 Assumption:
 * All reservations are entered into the system correctly <br> 
 
-### Book management:
+### Book management
 *Information: Librarians are able to add, update and remove books <br>
 
 Scope:
@@ -62,7 +61,7 @@ Scope:
 Assumption: 
 * All books are labelled and saved properly <br>
 
-### Overdue report:
+### Overdue report
 Information:
 * Librarians will have a generated list of overdue books <br>
 
@@ -72,7 +71,7 @@ Scope:
 Assumption:
 * All books were returned properly <br>
 
-### Account management:
+### Account management
 Information: 
 * Admins can manage the accounts (create, edit and delete) member and librarian accounts <br> 
 
@@ -82,7 +81,7 @@ Scope:
 Assumption:
 * All account changes are recorded accurately <br>
 
-### Rule configuration:
+### Rule configuration
 Information: 
 * Admins are able to set borrowing limits and late penalties <br>
 
@@ -92,7 +91,7 @@ Scope:
 Assumption: 
 * The system correctly saves and enforces updated rules <br>
 
-### Automatic status update:
+### Automatic status update
 Information:
 * The books status will automatically change based off of user actions <br>
  
@@ -102,7 +101,7 @@ Scope:
 Assumption: 
 * All borrowed and returned books are done correctly <br>
 
-### Notification system:
+### Notification system
 Information:
 * Sends notifications for due dates, reservation availably and overdue books <br> 
 
@@ -113,11 +112,46 @@ Assumption:
 * Users information is accurate and up to date <br> 
 
 
-Non-functional: 
-Performance 
+## Non-functional 
+### Performance 
+Information:
+* The borrowing and reserving actions should be completed quickly so that members get a short response time 
+* Updating books features for librarians should have a quick response time as well, so that necessary information about the books is updated as soon as it can be 
+* Admins should have a quick response time to deal with any issues with the system <br>
 
-Security 
+Scope: 
+* Applies to all the actions and features related to a role <br>
 
-Usability 
+Assumption:
+* The hardware is able to handle the expected user traffic <br>
 
-Testability 
+### Security
+Information:
+* Users passwords will be stored securely to protect their data <br>
+
+Scope:
+* Passwords are stored with an encryption method <br>
+
+Assumption: 
+* Hashing algorithms are used <br>
+
+### Usability 
+Information:
+* Clear interfaces are used to make sure easy access for everyone <br>
+
+Scope:
+* There are role specific interfaces that have clear navigation <br>
+
+Assumption: 
+* Layout is consistent across the different roles (member, librarian, admin) <br>
+
+
+### Testability 
+Information: 
+* How much the system supports testing <br>
+
+Scope:
+* The system supports integration and unit testing <br>
+
+Assumption:
+* Testing environments are available <br>
