@@ -11,7 +11,7 @@ Scope:
 Assumption: 
 * Users will have already registered and have an account <br>
 
-
+<br>
 ### Book search:
 Information:
 * Members can search for books off of their title or author and see the availability status <br>
