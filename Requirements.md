@@ -1,6 +1,13 @@
-User login:
-Information scope – 
-Assumption – 
+## Functional Requirements 
+
+### User login: <br>
+Information: <br>
+* Members, librarians and admins should be able to log in <br>
+Scope: 
+* Have a username and password <br>
+* Access will be grated to the different roles based on the login information 
+Assumption: 
+* Users will have already registered and have an account 
 
 Book search:
 Information scope – 
