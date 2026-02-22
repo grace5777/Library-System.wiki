@@ -3,10 +3,10 @@
 ### User login: <br>
 Information: <br>
 * Members, librarians and admins should be able to log in <br>
-Scope: 
+Scope: <br>
 * Have a username and password <br>
 * Access will be grated to the different roles based on the login information 
-Assumption: 
+Assumption: <br> 
 * Users will have already registered and have an account 
 
 Book search:
