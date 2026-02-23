@@ -27,10 +27,10 @@ Information:
 * Members are able to borrow books <br>
  
 Scope: 
-* Members are able to borrow up to 5 books at once <br>
+* Members are able to borrow up to 5 books at once unless the admin has changed their personal limit <br>
 
 Assumption:
-* The members account hasn't reached the 5 book limit <br>
+* The members account hasn't reached the book limit <br>
 
 ### Book returning
 Information:
