@@ -53,10 +53,10 @@ Assumption:
 * All reservations are entered into the system correctly <br> 
 
 ### Book management
-*Information: Librarians are able to add, update and remove books <br>
+* Information: Librarians are able to add, update and remove books <br>
 
 Scope:
-* Librarians manage the book information and its availability status <br>
+* Librarians manage the book information ( add, update and remove books) and its availability status <br>
  
 Assumption: 
 * All books are labelled and saved properly <br>
@@ -69,7 +69,7 @@ Scope:
 * Generating a list of overdue books with all necessary information (member and book title) <br>
 
 Assumption:
-* All books were returned properly <br>
+* List will include every overdue book <br>
 
 ### Account management
 Information: 
