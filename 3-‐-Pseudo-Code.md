@@ -1,6 +1,11 @@
-User login:  
+User:  
+CLASS User  
+username  
+password  
+name  
+email  
+role  
 
-START   
 OUTPUT "Enter your username"  
 INPUT username   
 IF username DOES NOT EXIST THEN  
@@ -11,6 +16,5 @@ INPUT password
 IF password DOES NOT MATCH THEN   
 OUTPUT "Invalid password"  
 ELSE LOG IN  
-END IF  
 
 
