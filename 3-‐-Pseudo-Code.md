@@ -39,6 +39,7 @@ END IF
 CHOICE:
 * Add book   
 * Edit book status    
+
 START IF   
 IF choice* = "Add book" THEN   
 INPUT book details*  
