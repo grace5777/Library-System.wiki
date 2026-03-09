@@ -1,4 +1,4 @@
-## User:   
+## User      
 ### Login  
 INPUT username  
 INPUT password  
