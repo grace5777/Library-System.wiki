@@ -38,7 +38,7 @@ END IF
 ### Update book record  
 CHOICE:
 * Add book   
-* Edit book status   
+* Edit book status    
 START IF   
 IF choice* = "Add book" THEN   
 INPUT book details*  
