@@ -1,7 +1,8 @@
 ## User Class  
-1. Get username  
-2. Check password - correct  
-3. Check password - incorrect  
+FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
+1. getUsername() | retrieve username | "Grace" | "Grace" | ACTUAL RESULTS  
+2. checkPassword() | incorrect password | "123" | 0 | ACTUAL RESULTS 
+3. checkPassword() | correct password | "password" | 1 | ACTUAL RESULTS 
 4. Get name  
 5. Get email  
 6. Get userID  
