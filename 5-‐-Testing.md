@@ -1,17 +1,28 @@
 ## User Class  
 FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
-1. getUsername() | retrieve username | "Grace" | "Grace" | ACTUAL RESULTS  
+1. getUsername() | retrieve username | "Grace5777" | "Grace5777" | ACTUAL RESULTS  
 2. checkPassword() | incorrect password | "123" | 0 | ACTUAL RESULTS 
 3. checkPassword() | correct password | "password" | 1 | ACTUAL RESULTS 
-4. Get name  
-5. Get email  
-6. Get userID  
+4. getName() | retrieve name | "Grace" | "Grace" | ACTUAL RESULTS  
+5. getUserID() | retrieve user ID | "22" | "22" | ACTUAL RESULTS   
+6. viewProfile() | display all the user info | user object with user ID, name, email | ID, name, email | ACTUAL RESULT  
 
 
 ## Librarian Class  
 FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
 1. addBook() | adds a new book into the system | book details | book is added | ACTUAL RESULTS   
-2. updateBook() | updates a books deatils | details that will be changed | details are updated | ACTUAL RESULTS    
+2. updateBook() | updates a books details | details that will be changed | details are updated | ACTUAL RESULTS    
 3. removeBook() |  removes a book from the system | bookID | the book will be deleted | ACTUAL RESULTS  
 4. updateBookStatus() | update the status of a book | new status | changes what the status of the book was | ACTUAL RESULTS   
 5. generateReport() | generate a report of overdue books | select the option | makes a list of overdue books | provides a list of all overdue books | ACTUAL RESULTS    
+
+
+## Member Class   
+FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
+1. menu() | option selection | search book | call searchBook() | EXPECTED RESULTS   
+2. borrowBook() | borrow an available book | bookID = 1 | output that the book has been borrowed and the status has changed to borrowed | ACTUAL RESULTS   
+3. borrowBook() | borrow an unavailable book | bookID = 1 | output that book is unavailable | ACTUAL RESULTS   
+4. returnBook() | return a borrowed book | bookID = 1 | output that the book has been returned and the book status changes to available | ACTUAL RESULT   
+5. reserveBook() | reserve a book | bookID = 1 | output that the book has been reserved and change the status to reserved | ACTUAL RESULT  
+6. searchBook() | search for a existing book | title = "testing" | call displayBook() to display the book info | ACTUAL RESULT   
+7. searchBook() | search for a book that doesn't exist | "fish" | output that no books were found | ACTUAL RESULT      
