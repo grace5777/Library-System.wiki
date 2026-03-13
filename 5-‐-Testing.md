@@ -26,3 +26,11 @@ FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS
 5. reserveBook() | reserve a book | bookID = 1 | output that the book has been reserved and change the status to reserved | ACTUAL RESULT  
 6. searchBook() | search for a existing book | title = "testing" | call displayBook() to display the book info | ACTUAL RESULT   
 7. searchBook() | search for a book that doesn't exist | "fish" | output that no books were found | ACTUAL RESULT      
+
+
+## Admin Class   
+FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
+1. createAccount() | add a new user | user info | creates a new login | ACTUAL RESULTS   
+2. deleteAccount() | delete a user | deletes a user login and removes it | ACTUAL RESULTS   
+3. changeBorrowLimit() | set a new borrowing limit | 8 | changes the borrow limit to 8 | ACTUAL RESULTS   
+4. assignRole() | change user role | username and the new role | changes the users role | ACTUAL RESULTS   
