@@ -1,6 +1,7 @@
 ## User Class  
 FUNCTION | TEST CASE | INPUT | EXPEXTED RESULTS | ACTUAL RESULTS   
-1. getUsername() | retrieve username | "Grace5777" | "Grace5777" | ACTUAL RESULTS  
+1. getUsername() | retrieve username | "Grace5777" | "Grace5777" | 
+<img width="395" height="57" alt="image" src="https://github.com/user-attachments/assets/ef2f5702-c338-4621-b3ff-24f307a0d4a8" />     
 2. checkPassword() | incorrect password | "123" | 0 | ACTUAL RESULTS 
 3. checkPassword() | correct password | "password" | 1 | ACTUAL RESULTS 
 4. getName() | retrieve name | "Grace" | "Grace" | ACTUAL RESULTS  
